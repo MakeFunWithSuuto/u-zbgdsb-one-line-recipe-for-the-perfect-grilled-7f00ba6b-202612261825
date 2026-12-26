@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const ENTRY =
-  "Pack 1.5 oz each grated sharp cheddar and Gruyère between two ½-inch sourdough slices, brush thin mayo outside, cook low in a buttered pan 4 min lidded, flip to brown 3 min, and rest on a wire rack.";
+  "Pack 3 oz grated 1:1 sharp cheddar and Gruyère between ½-inch sourdough slices, coat outsides in thin mayo, pan-cook low 4 min covered, flip and brown 3 min uncovered, and rest 1 min on a wire rack.";
 
 export function buildEntry(): string {
   return ENTRY;

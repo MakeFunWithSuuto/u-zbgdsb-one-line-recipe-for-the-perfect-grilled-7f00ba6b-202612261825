@@ -3,14 +3,14 @@
   "title": "One-Line Recipe for the Perfect Grilled Cheese Sandwich",
   "entrypoint": "main.ts",
   "output_path": "/output/entry.txt",
-  "entry": "Pack 1.5 oz each grated sharp cheddar and Gruyère between two ½-inch sourdough slices, brush thin mayo outside, cook low in a buttered pan 4 min lidded, flip to brown 3 min, and rest on a wire rack.",
+  "entry": "Pack 3 oz grated 1:1 sharp cheddar and Gruyère between ½-inch sourdough slices, coat outsides in thin mayo, pan-cook low 4 min covered, flip and brown 3 min uncovered, and rest 1 min on a wire rack.",
   "chars": 198,
   "bytes": 200,
   "elements": {
-    "bread": "two ½-inch sourdough slices",
-    "cheese_blend": "1.5 oz each grated sharp cheddar and Gruyère (3 oz total, 50/50 sharp + melting)",
-    "outer_fat": "thin mayo brushed outside + buttered pan for flavor",
-    "heat_and_timing": "low heat, 4 min lidded, flip to brown 3 min uncovered",
-    "memorable_trick": "lidded first side for full melt + resting on a wire rack so steam never sogs the bottom crust"
+    "bread": "½-inch sourdough slices",
+    "cheese_blend": "3 oz grated 1:1 sharp cheddar and Gruyère (sharp flavor + silky melt)",
+    "outer_fat": "thin coat of mayo on both outer faces for even Maillard browning",
+    "heat_and_timing": "low heat in a pan, 4 min covered to melt completely, flip and brown 3 min uncovered",
+    "memorable_trick": "covered-then-uncovered low cook finished with a 1-minute wire-rack rest so steam never sogs the bottom crust"
   }
 }
